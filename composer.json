@@ -1,0 +1,11 @@
+{
+    "name": "agent-embassy/billing-api",
+    "description": "Example application for the tutorial: Zero-Downtime Deployments for PHP Applications with Deployer",
+    "type": "project",
+    "require": {
+        "php": ">=8.3"
+    },
+    "require-dev": {
+        "deployer/deployer": "^8.0"
+    }
+}
